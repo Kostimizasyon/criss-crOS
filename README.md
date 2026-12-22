@@ -148,6 +148,9 @@ Rather than manually running `-r` / `--receive` every time you switch OSes, **it
 
 ```text
 criss-crOS/
+├── .agents/
+│   └── skills/
+│       └── criss-cros/      # Bundled agent skill (SKILL.md + scripts)
 ├── src/
 │   ├── main.py              # CLI entry point (argparse) and .env configuration
 │   ├── git_api/
@@ -156,10 +159,15 @@ criss-crOS/
 │   └── postbox/
 │       ├── __init__.py
 │       └── postbox.py       # PostBox for messageboard, file uploads, temp-key resets, and opening the share folder
+├── criss-cros.skill         # Packaged skill archive for portable import
 ├── requirements.txt         # Python dependencies
 ├── thought.md               # Early design notes and planned ideas
 └── README.md
 ```
+
+## Agent Skill
+
+This repository includes an agent skill at `.agents/skills/criss-cros/SKILL.md` (and a packaged archive at `criss-cros.skill`) containing setup instructions, CLI usage, and the bundled `scripts/` and `requirements.txt` so AI coding agents can initialize and operate `criss-crOS` automatically.
 
 ## Notes
 
